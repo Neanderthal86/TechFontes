@@ -12,11 +12,11 @@
 
 ---
 
-## Quem somos
+## Oi, eu sou o Thiago
 
-A Tech Fontes atua como o departamento de TI de empresas que não têm uma equipe interna. Cuidamos da tecnologia para que você possa cuidar do negócio: computadores funcionando, dados protegidos e alguém de confiança a um chamado de distância.
+Cuido da TI de pequenas e médias empresas no Rio de Janeiro. Atuo como o departamento de TI de quem não tem uma equipe interna: deixo computadores funcionando, dados protegidos e alguém de confiança a um chamado de distância, para você cuidar do negócio.
 
-## O que fazemos
+## O que eu faço
 
 - **Suporte técnico:** atendimento remoto e presencial, manutenção e inventário de equipamentos.
 - **Infraestrutura e redes:** servidores Windows e Linux, Active Directory, file server, Wi-Fi corporativo, VLANs e VPNs.
@@ -29,9 +29,9 @@ A Tech Fontes atua como o departamento de TI de empresas que não têm uma equip
 
 | Projeto | Para que serve |
 | :--- | :--- |
-| [**tf-toolkit**](https://github.com/Neanderthal86/tf-toolkit) | Painel em PowerShell para diagnóstico, manutenção preventiva e instalação de softwares em estações Windows. |
+| [**tf-toolkit**](https://github.com/Neanderthal86/tf-toolkit) | Painel em PowerShell que uso para diagnóstico, manutenção preventiva e instalação de softwares em estações Windows. |
 
-## Como falar com a gente
+## Como falar comigo
 
 - Site: [techfontes.com.br](https://techfontes.com.br)
 - E-mail: [fontes@techfontes.com.br](mailto:fontes@techfontes.com.br)
