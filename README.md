@@ -25,11 +25,20 @@ Cuido da TI de pequenas e médias empresas no Rio de Janeiro. Atuo como o depart
 - **CFTV:** instalação, manutenção e monitoramento remoto com equipamentos Intelbras.
 - **Consultoria:** diagnóstico de infraestrutura, segurança da informação e planejamento de crescimento.
 
+## Tecnologias com que trabalho
+
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Dell PowerEdge](https://img.shields.io/badge/Dell_PowerEdge-007DB8?style=flat-square&logo=dell&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense%20%2F%20OPNsense-212121?style=flat-square&logo=pfsense&logoColor=white)
+
 ## Projetos abertos
 
 | Projeto | Para que serve |
 | :--- | :--- |
-| [**tf-toolkit**](https://github.com/Neanderthal86/tf-toolkit) | Painel em PowerShell que uso para diagnóstico, manutenção preventiva e instalação de softwares em estações Windows. |
+| [**tf-toolkit**](https://github.com/Tech-Fontes/tf-toolkit) | Painel em PowerShell que uso para diagnóstico, manutenção preventiva e instalação de softwares em estações Windows. |
 
 ## Como falar comigo
 
