@@ -33,6 +33,8 @@ Cuido da TI de pequenas e médias empresas no Rio de Janeiro. Atuo como o depart
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Dell PowerEdge](https://img.shields.io/badge/Dell_PowerEdge-007DB8?style=flat-square&logo=dell&logoColor=white)
 ![pfSense](https://img.shields.io/badge/pfSense%20%2F%20OPNsense-212121?style=flat-square&logo=pfsense&logoColor=white)
+![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
+![Intelbras](https://img.shields.io/badge/Intelbras-00A335?style=flat-square)
 
 ## Projetos abertos
 
